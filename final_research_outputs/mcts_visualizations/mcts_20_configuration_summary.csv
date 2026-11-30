@@ -1,0 +1,9 @@
+Metric,Value
+Number of evaluated configurations,20.0
+Best development Macro F1,0.45865673105536225
+Best configuration evaluation number,19.0
+Mean development Macro F1,0.3591792344886035
+Minimum development Macro F1,0.193085696905009
+Maximum development Macro F1,0.45865673105536225
+Total evaluation runtime (hours),5.955452423416654
+Mean runtime per evaluation (minutes),17.866357270249964

@@ -1,0 +1,4 @@
+Feature Type,Number of Features,Number of Training Records,Non-Zero Values
+TF-IDF Text,10000,14161,1202646
+HOG + RGB Image,348,14161,4907481
+Fused Multimodal,10348,14161,6110127

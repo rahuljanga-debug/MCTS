@@ -1,0 +1,59 @@
+{
+    "local_json_files": 24776,
+    "local_image_files": 24786,
+    "valid_json_records": 24776,
+    "invalid_json_records": 0,
+    "missing_plot": 0,
+    "missing_genres": 0,
+    "readable_images": 24786,
+    "corrupt_images": 0,
+    "duplicate_json_stems": 0,
+    "duplicate_image_stems": 0,
+    "duplicate_split_ids": 0,
+    "split_overlap_count": 0,
+    "missing_training_genres": [
+        "Adult"
+    ],
+    "rare_training_genres": [
+        {
+            "genre": "Reality-TV",
+            "training_records": 1
+        },
+        {
+            "genre": "Talk-Show",
+            "training_records": 2
+        }
+    ],
+    "splits": {
+        "train": {
+            "split_ids": 15552,
+            "unique_split_ids": 15552,
+            "json_matches": 14820,
+            "image_matches": 14859,
+            "readable_images": 14859,
+            "usable_paired_records": 14161,
+            "excluded_from_usable": 1391,
+            "unique_genres": 26
+        },
+        "dev": {
+            "split_ids": 2608,
+            "unique_split_ids": 2608,
+            "json_matches": 2503,
+            "image_matches": 2496,
+            "readable_images": 2496,
+            "usable_paired_records": 2396,
+            "excluded_from_usable": 212,
+            "unique_genres": 25
+        },
+        "test": {
+            "split_ids": 7799,
+            "unique_split_ids": 7799,
+            "json_matches": 7453,
+            "image_matches": 7431,
+            "readable_images": 7431,
+            "usable_paired_records": 7103,
+            "excluded_from_usable": 696,
+            "unique_genres": 25
+        }
+    }
+}

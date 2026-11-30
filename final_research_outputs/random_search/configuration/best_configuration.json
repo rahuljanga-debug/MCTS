@@ -1,0 +1,28 @@
+{
+    "configuration_id": "270062fd95e8c42f0cc1",
+    "algorithm": "Random Search",
+    "selection_metric": "Development Macro F1",
+    "best_development_macro_f1": 0.45141014464050344,
+    "configuration": {
+        "lowercase": true,
+        "stop_words": "english",
+        "ngram_range": [
+            1,
+            1
+        ],
+        "max_text_features": 5000,
+        "image_size": [
+            96,
+            96
+        ],
+        "hog_orientations": 12,
+        "pixels_per_cell": [
+            16,
+            16
+        ],
+        "colour_bins": 16,
+        "image_normalization": "none",
+        "text_weight": 1.0,
+        "image_weight": 0.5
+    }
+}

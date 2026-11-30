@@ -1,0 +1,73 @@
+{
+    "local_json_files": 24776,
+    "local_images": 24786,
+    "valid_json": 24776,
+    "invalid_json": 0,
+    "missing_plot": 0,
+    "missing_genres": 0,
+    "records_with_plot_and_genres": 24776,
+    "unique_genres": 27,
+    "genre_distribution": {
+        "Short": 443,
+        "Documentary": 1976,
+        "Comedy": 8185,
+        "Adventure": 2607,
+        "Fantasy": 1828,
+        "Sci-Fi": 1905,
+        "Action": 3411,
+        "Crime": 3653,
+        "Western": 676,
+        "Drama": 13317,
+        "Horror": 2585,
+        "Romance": 5126,
+        "History": 1092,
+        "War": 1278,
+        "Animation": 952,
+        "Family": 1604,
+        "Mystery": 1959,
+        "Sport": 603,
+        "Thriller": 4965,
+        "Biography": 1285,
+        "Music": 993,
+        "Musical": 804,
+        "Film-Noir": 326,
+        "Adult": 4,
+        "Talk-Show": 2,
+        "News": 59,
+        "Reality-TV": 1
+    },
+    "multi_label_distribution": {
+        "1": 5676,
+        "2": 7824,
+        "4": 3278,
+        "3": 6581,
+        "5": 1116,
+        "6": 245,
+        "7": 45,
+        "9": 3,
+        "8": 6,
+        "10": 2
+    },
+    "json_without_image": 1116,
+    "image_without_json": 1126,
+    "splits": {
+        "train": {
+            "split_count": 15552,
+            "json_matches": 14820,
+            "image_matches": 14859,
+            "paired_matches": 14161
+        },
+        "dev": {
+            "split_count": 2608,
+            "json_matches": 2503,
+            "image_matches": 2496,
+            "paired_matches": 2396
+        },
+        "test": {
+            "split_count": 7799,
+            "json_matches": 7453,
+            "image_matches": 7431,
+            "paired_matches": 7103
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "configuration_id": "7d2c3789b0b33282ae11",
+    "algorithm": "Monte Carlo Tree Search",
+    "selection_metric": "Development Macro F1",
+    "best_development_macro_f1": 0.458657,
+    "configuration": {
+        "lowercase": true,
+        "stop_words": null,
+        "ngram_range": [
+            1,
+            1
+        ],
+        "max_text_features": 10000,
+        "image_size": [
+            64,
+            64
+        ],
+        "hog_orientations": 9,
+        "pixels_per_cell": [
+            16,
+            16
+        ],
+        "colour_bins": 8,
+        "image_normalization": "standard",
+        "text_weight": 1.0,
+        "image_weight": 0.5
+    }
+}

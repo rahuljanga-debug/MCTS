@@ -1,0 +1,13 @@
+{
+    "dataset_loading_seconds": 393.75876859994605,
+    "feature_extraction_seconds": 775.689095400041,
+    "classifier_training_seconds": 126.83688109996729,
+    "total_execution_seconds": 1328.3343823000323,
+    "train_records": 14161,
+    "development_records": 2396,
+    "test_records": 7103,
+    "text_feature_count": 5000,
+    "image_feature_count": 1248,
+    "fused_feature_count": 6248,
+    "configuration_id": "270062fd95e8c42f0cc1"
+}

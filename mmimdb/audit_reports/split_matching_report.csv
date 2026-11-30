@@ -1,0 +1,4 @@
+﻿split,split_count,json_matches,image_matches,paired_matches,missing_json,missing_images
+train,15552,14820,14859,14161,732,693
+dev,2608,2503,2496,2396,105,112
+test,7799,7453,7431,7103,346,368

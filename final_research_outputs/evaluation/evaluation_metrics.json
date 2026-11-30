@@ -1,0 +1,29 @@
+{
+    "experiment": "MCTS-Based Automated Data Preparation, Alignment and Fusion for Multimodal Datasets",
+    "configuration_id": "7d2c3789b0b33282ae11",
+    "primary_metric": "Macro F1",
+    "development_metrics": {
+        "accuracy_subset": 0.16235392320534223,
+        "macro_precision": 0.6337814753114489,
+        "micro_precision": 0.6745406824146981,
+        "macro_recall": 0.38046718510851146,
+        "micro_recall": 0.5176233635448136,
+        "macro_f1": 0.4586031197813359,
+        "micro_f1": 0.5857549857549857,
+        "weighted_f1": 0.5707470309596757,
+        "hamming_loss": 0.07585559265442404,
+        "prediction_time_seconds": 0.16462870012037456
+    },
+    "test_metrics": {
+        "accuracy_subset": 0.16359284809235533,
+        "macro_precision": 0.6206455537960197,
+        "micro_precision": 0.6759922411220531,
+        "macro_recall": 0.37056326492942865,
+        "micro_recall": 0.513458378194594,
+        "macro_f1": 0.4490864422849202,
+        "micro_f1": 0.5836204953141606,
+        "weighted_f1": 0.5683470867075413,
+        "hamming_loss": 0.07584236707494486,
+        "prediction_time_seconds": 0.3900159001350403
+    }
+}
